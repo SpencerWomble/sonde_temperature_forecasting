@@ -1,1 +1,22 @@
-data/
+# Data
+data/raw/
+data/processed/
+# keep data/sample/ tracked
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.positron/
+.idea/
